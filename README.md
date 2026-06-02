@@ -12,6 +12,37 @@ back to the records they used.
 
 Repository: `https://github.com/DavidZhu258/vectordbz`
 
+## Product Screenshots
+
+Current Chance / VectorDBZ product snapshots:
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="docs/screenshots/chance-product/chance-trend-overview-2026-04-13.png">
+        <img src="docs/screenshots/chance-product/chance-trend-overview-2026-04-13.png" alt="Chance trend overview dashboard" width="420">
+      </a>
+      <br>
+      <strong>Trend overview</strong>
+    </td>
+    <td width="50%">
+      <a href="docs/screenshots/chance-product/chance-pricing-research-intelligence.png">
+        <img src="docs/screenshots/chance-product/chance-pricing-research-intelligence.png" alt="Chance pricing and research intelligence access" width="420">
+      </a>
+      <br>
+      <strong>Pricing and access</strong>
+    </td>
+  </tr>
+</table>
+
+Selected data-scale evidence from the archived product UI:
+
+- [Dashboard overview](docs/screenshots/mind-mirror-archive/dashboard-overview.png): 130.2K tracked users, 1,631 active topics, and 217.4K posts today.
+- [Job market intelligence](docs/screenshots/mind-mirror-archive/intelligence-job-market.png): 5.0K jobs analyzed, 1.5K fully remote jobs, and 1.6K AI-core jobs.
+- [Gig board](docs/screenshots/mind-mirror-archive/gig-board.png): 2.6K gigs and 2,012 remote gigs.
+- [Product landscape](docs/screenshots/mind-mirror-archive/intelligence-products.png): 30-day mentions including Claude 14.6K and OpenAI 6.6K.
+- [Signals overview](docs/screenshots/mind-mirror-archive/signals-overview.png): 105 total signals across 9 signal types.
+
 ## Current Release Line
 
 - `v1.0` is the clean baseline imported from the earlier workspace. It keeps the
@@ -123,7 +154,9 @@ Before every public push:
   `.env` files, archives, caches, and generated stores;
 - keep GitHub Actions permissions minimal, especially `GITHUB_TOKEN`;
 - avoid committing large generated artifacts such as `node_modules`, `.next`,
-  vector stores, screenshots, and backup archives;
+  vector stores, ad-hoc screenshots, and backup archives;
+- keep only reviewed portfolio screenshots under `docs/screenshots/` when they
+  document a no-longer-deployed product state;
 - rotate any secret that ever appears in a commit before considering history
   cleanup;
 - enable GitHub secret scanning and push protection on the repository.
@@ -136,3 +169,5 @@ Before every public push:
 - [v2 Harness Execution Plan](docs/vectordbz_v2_harness_execution_plan.md)
 - [v2 Minimal Product Harness](docs/vectordbz_v2_minimal_product_harness.md)
 - [Source Onboarding Guide](docs/ADDING_A_DATABASE.md)
+- [Chance / VectorDBZ Product Screenshots](docs/screenshots/chance-product/README.md)
+- [Archived Mind Mirror / VectorDBZ Screenshots](docs/screenshots/mind-mirror-archive/README.md)

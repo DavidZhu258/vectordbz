@@ -121,6 +121,7 @@ indexer/chroma_store/
 # Local logs, screenshots, and deploy bundles
 *.log
 *.png
+!docs/screenshots/**/*.png
 *.tar
 *.tar.gz
 *.zip
