@@ -158,7 +158,14 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          forbidden="$(git ls-files | grep -E '(^|/)(node_modules|\.next|\.vite|__pycache__|chroma_store)(/|$)|\.(tar|tar\.gz|zip|7z|png)$|(^|/)\.env$' || true)"
+          generated_pattern='(^|/)(node_modules|\.next|\.vite|__pycache__|chroma_store)(/|$)|\.(tar|tar\.gz|zip|7z|png)$|(^|/)\.env$'
+          allowed_artifact_pattern='^docs/screenshots/.*\.png$'
+          forbidden="$(
+            git ls-files |
+              grep -E "$generated_pattern" |
+              grep -Ev "$allowed_artifact_pattern" ||
+              true
+          )"
           if [ -n "$forbidden" ]; then
             echo "Generated or local-only tracked files:"
             echo "$forbidden"
