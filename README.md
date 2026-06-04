@@ -19,18 +19,50 @@ Current Chance / VectorDBZ product snapshots:
 <table>
   <tr>
     <td width="50%">
-      <a href="docs/screenshots/chance-product/chance-trend-overview-2026-04-13.png">
-        <img src="docs/screenshots/chance-product/chance-trend-overview-2026-04-13.png" alt="Chance trend overview dashboard" width="420">
+      <a href="docs/screenshots/chance-product/chance-agent-home.png">
+        <img src="docs/screenshots/chance-product/chance-agent-home.png" alt="Chance personal research agent home screen" width="420">
       </a>
       <br>
-      <strong>Trend overview</strong>
+      <strong>Personal Agent</strong>
+    </td>
+    <td width="50%">
+      <a href="docs/screenshots/chance-product/chance-trend-overview-core-findings.png">
+        <img src="docs/screenshots/chance-product/chance-trend-overview-core-findings.png" alt="Chance trend overview with source counts and core findings" width="420">
+      </a>
+      <br>
+      <strong>Trend Overview</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="docs/screenshots/chance-product/chance-trend-analysis-commercial-opportunities.png">
+        <img src="docs/screenshots/chance-product/chance-trend-analysis-commercial-opportunities.png" alt="Chance trend analysis commercial opportunities" width="420">
+      </a>
+      <br>
+      <strong>Commercial Opportunities</strong>
+    </td>
+    <td width="50%">
+      <a href="docs/screenshots/chance-product/chance-papers-categories.png">
+        <img src="docs/screenshots/chance-product/chance-papers-categories.png" alt="Chance papers category browser" width="420">
+      </a>
+      <br>
+      <strong>Papers</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="docs/screenshots/chance-product/chance-reddit-categories.png">
+        <img src="docs/screenshots/chance-product/chance-reddit-categories.png" alt="Chance Reddit category browser" width="420">
+      </a>
+      <br>
+      <strong>Reddit</strong>
     </td>
     <td width="50%">
       <a href="docs/screenshots/chance-product/chance-pricing-research-intelligence.png">
-        <img src="docs/screenshots/chance-product/chance-pricing-research-intelligence.png" alt="Chance pricing and research intelligence access" width="420">
+        <img src="docs/screenshots/chance-product/chance-pricing-research-intelligence.png" alt="Chance research intelligence pricing page" width="420">
       </a>
       <br>
-      <strong>Pricing and access</strong>
+      <strong>Pricing</strong>
     </td>
   </tr>
 </table>
