@@ -1,0 +1,25 @@
+repo: "vectordbz"
+eval_type: "rag_retrieval_qa"
+schema: "rag_retrieval_qa_case.schema.json"
+gold_target: "200"
+scoring:
+  accuracy_weight: 0.70
+  feasibility_weight: 0.30
+  seed_suite_required: true
+  hard_negatives_required: true
+metrics:
+  - precision_at_10
+  - recall_at_20
+  - ndcg_at_10
+  - citation_support
+  - abstention_accuracy
+  - p95_latency
+reporting_fields:
+  - run_id
+  - git_commit
+  - dataset_version
+  - accuracy_summary
+  - feasibility_summary
+  - failures
+  - cost
+  - latency
