@@ -1,0 +1,41 @@
+{
+  "status": "pass",
+  "generated_at": "2026-06-08T17:24:32Z",
+  "repo": "vectordbz",
+  "seed_path": "evals\\gold\\seed_gold.jsonl",
+  "seed_case_count": 3,
+  "hard_negative_count": 1,
+  "referenced_file_count": 7,
+  "referenced_files": {
+    "README.md": {
+      "size_bytes": 8921,
+      "sha256": "4832af743f389add8cb67cbb0f8afe1820fbe931c48320fd55e93872cf535712"
+    },
+    "docs/ARCHITECTURE.md": {
+      "size_bytes": 3804,
+      "sha256": "ed7d4a05a0104bd74891363175c2a030764e848683a61d48637ce84aa74d7249"
+    },
+    "tests/vectordbz_v2/test_api.py": {
+      "size_bytes": 1248,
+      "sha256": "c1de801f275229f43d9851c0572695de2f0a3fb9e58fb415434f9be36c77a23d"
+    },
+    "tests/vectordbz_v2/test_collector_health.py": {
+      "size_bytes": 3806,
+      "sha256": "05d7be5b22921a3b8513041188235be5463c85d05d513119dc637191678bc6f2"
+    },
+    "docs/DEVELOPMENT.md": {
+      "size_bytes": 3236,
+      "sha256": "1b2c9f19470074f6d891891d33abac2b9dacf28bf8551062633fd86aa24064be"
+    },
+    "tests/vectordbz_v2/test_config_security.py": {
+      "size_bytes": 815,
+      "sha256": "bfdeaa850ba12b70ee377eb9bb127330c397d4cda6d890450cd26e092c1a1941"
+    },
+    "SECURITY.md": {
+      "size_bytes": 1623,
+      "sha256": "89e526979cff9433056bac079b524dd23bfc77c25c168142c4ca295bb347b551"
+    }
+  },
+  "failures": [],
+  "note": "This validates gold seed traceability and feasibility scaffolding; it does not claim model-quality scores yet."
+}

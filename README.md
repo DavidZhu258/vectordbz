@@ -203,3 +203,12 @@ Before every public push:
 - [Source Onboarding Guide](docs/ADDING_A_DATABASE.md)
 - [Chance / VectorDBZ Product Screenshots](docs/screenshots/chance-product/README.md)
 - [Archived Mind Mirror / VectorDBZ Screenshots](docs/screenshots/mind-mirror-archive/README.md)
+
+## Evaluation Evidence
+
+This repository includes a seed-gold evaluation scaffold under `evals/`.
+
+- Plan: [`gold_testset_plan.md`](gold_testset_plan.md)
+- Current results: [`EVAL_RESULTS.md`](EVAL_RESULTS.md)
+- Latest machine-readable validation: [`evals/results/latest_seed_validation.json`](evals/results/latest_seed_validation.json)
+- GitHub Actions: `Eval Seed Validation`

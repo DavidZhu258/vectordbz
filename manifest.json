@@ -1,0 +1,20 @@
+{
+  "repo": "vectordbz",
+  "url": "https://github.com/DavidZhu258/vectordbz",
+  "tier": "A-core",
+  "priority_score": 98,
+  "project_bucket": "Vector database / RAG analytics product",
+  "eval_type": "rag_retrieval_qa",
+  "gold_target": "200",
+  "seed_case_count": 3,
+  "local_target_detected": "E:\\python_project\\vectordbz",
+  "files": [
+    "gold_testset_plan.md",
+    "evals/README.md",
+    "evals/gold/seed_gold.jsonl",
+    "evals/gold/full_gold.jsonl",
+    "evals/gold/annotation_template.csv",
+    "evals/rubrics/rubric.yaml",
+    "evals/scripts/README.md"
+  ]
+}
